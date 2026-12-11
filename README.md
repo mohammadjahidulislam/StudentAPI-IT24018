@@ -1,6 +1,6 @@
 # Student Management REST API (Spring Boot)
 
-**GitHub Repo:** https://github.com/mohammadjahidulislam/student-api
+**GitHub Repo:** https://github.com/mohammadjahidulislam/StudentAPI-IT24018
 
 ## Student Information
 

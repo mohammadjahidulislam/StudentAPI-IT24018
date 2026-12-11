@@ -1,0 +1,3 @@
+com\example\studentapi\StudentApiApplication.class
+com\example\studentapi\controller\StudentController.class
+com\example\studentapi\model\Student.class

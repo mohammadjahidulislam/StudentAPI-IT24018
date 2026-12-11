@@ -405,45 +405,33 @@ mvn spring-boot:run
 
 ### 7.1 POST: Add a student
 
-`POST http://localhost:8080/api/students` → expected **201 Created**
-
-![POST Add Student](screenshots/1-post-add-student.png)
+<img width="792" height="768" alt="Screenshot 2026-12-11 151210" src="https://github.com/user-attachments/assets/4bed6781-f495-41b0-9fd1-6a28271652c5" />
 
 ### 7.2 GET: Get all students
 
-`GET http://localhost:8080/api/students` → expected **200 OK**
-
-![GET All Students](screenshots/2-get-all-students.png)
+`<img width="888" height="756" alt="Screenshot 2026-12-11 151844" src="https://github.com/user-attachments/assets/f043a690-f275-4615-897c-5b2cfbd4e297" />
 
 ### 7.3 GET: Get student by ID
 
-`GET http://localhost:8080/api/students/101` → expected **200 OK**
+`<img width="888" height="756" alt="Screenshot 2026-12-11 151844" src="https://github.com/user-attachments/assets/d1e15bd8-d78e-4ae7-8c31-a148e458a601" />
 
-![GET Student By ID](screenshots/3-get-student-by-id.png)
 
 ### 7.4 PUT: Update a student
 
-`PUT http://localhost:8080/api/students/101` → expected **200 OK**
+<img width="890" height="742" alt="Screenshot 2026-12-11 151941" src="https://github.com/user-attachments/assets/b49ea43b-cfb0-4ee2-80e4-4c758f95a737" />
 
-![PUT Update Student](screenshots/4-put-update-student.png)
 
 ### 7.5 DELETE: Delete a student
 
-`DELETE http://localhost:8080/api/students/101` → expected **200 OK**
+<img width="902" height="627" alt="Screenshot 2026-12-11 152033" src="https://github.com/user-attachments/assets/243fcb05-b110-4676-a097-d44032494176" />
 
-![DELETE Student](screenshots/5-delete-student.png)
+
 
 ### 7.6 Bonus: Error cases (optional)
 
-**404 Not Found** (wrong ID)
+<img width="910" height="736" alt="Screenshot 2026-12-11 152115" src="https://github.com/user-attachments/assets/2cbb3abb-98e3-4f8f-a376-fec5ab514f73" />
 
-![404 Not Found](screenshots/6-error-404.png)
 
-**400 Bad Request** (empty name)
-
-![400 Validation Error](screenshots/7-error-400.png)
-
----
 
 ## 8. Conclusion
 
